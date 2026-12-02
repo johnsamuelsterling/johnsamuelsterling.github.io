@@ -18,3 +18,4 @@ permalink: /teaching/261Fall2026/
 - [Quiz 08](/teaching/261Fall2026/quiz-solutions/Quiz8SolnsMA261F2026.pdf)
 - [Quiz 09](/teaching/261Fall2026/quiz-solutions/Quiz9SolnsMA261F2026.pdf)
 - [Midterm 2 Practice Problems](/teaching/261Fall2026/quiz-solutions/Exam2Rev261.pdf)
+- [Quiz 10](/teaching/261Fall2026/quiz-solutions/Quiz10SolnsMA261F2026.pdf)
